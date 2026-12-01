@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Notes for coding agents working on this blog, mostly on how to write a post about a new **Mug Shot** feature with screenshots, a demo GIF, and a local preview. The GaggiMate post (`_posts/2026-11-30-gaggimate-shots.md`) was made this way; follow the same steps next time.
+Notes for coding agents working on this blog, mostly on how to write a post about a new **Mug Shot** feature with screenshots, a demo GIF, and a local preview. The GaggiMate post (`_posts/2026-12-01-gaggimate-shots.md`) was made this way; follow the same steps next time.
 
 The site is Jekyll (Indigo theme) on GitHub Pages at https://d-halverson.github.io. Posts live in `_posts/`, images in `assets/images/<topic>/` (Mug Shot uses `assets/images/coffeetracker/`). Helper scripts live in `_tools/`. Jekyll ignores folders that start with `_`, so they're never published. `AGENTS.md` is in `_config.yml`'s `exclude` list for the same reason.
 
@@ -27,7 +27,7 @@ Front matter (copy from the last post and adjust):
 ---
 title: "..."
 layout: post
-date: 2026-11-30 16:00
+date: 2026-12-01 16:00
 image: /assets/images/coffeetracker/<thumbnail>.png
 headerImage: false
 tag:

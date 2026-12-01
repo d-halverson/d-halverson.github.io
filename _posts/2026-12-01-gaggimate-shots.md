@@ -1,7 +1,7 @@
 ---
 title: "Recording Espresso Shots from a GaggiMate in Mug Shot"
 layout: post
-date: 2026-11-30 16:00
+date: 2026-12-01 16:00
 image: /assets/images/coffeetracker/gaggimate-shot-analysis.png
 headerImage: false
 tag:
