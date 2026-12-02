@@ -15,6 +15,7 @@ The site is Jekyll (Indigo theme) on GitHub Pages at https://d-halverson.github.
 
 Style, based on the author's own edits to earlier posts:
 - **Short.** A couple of sections, each with an image and a few paragraphs.
+- **Light-hearted, not a technical write-up.** It's a fun blog about side projects. Say what the feature does and why it's neat; leave out implementation details like protocols, CORS, browser support, or how data is fetched.
 - **Open neutral and product-first, not personal.** Start with what Mug Shot now does ("Mug Shot now supports pulling shot data from espresso machines with a PID controller, starting with GaggiMate"), not "My machine…".
 - **No "What's next" section.**
 - **No model-version or pricing-tier trivia.** Say "Gemini Flash-Lite", not which point release or endpoint.

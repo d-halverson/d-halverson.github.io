@@ -25,8 +25,6 @@ description: Recording a GaggiMate espresso shot live into a Mug Shot check-in, 
 
 Pick **Espresso**, tap **Record this shot from your machine**, and connect to `gaggimate.local`. Then pull the shot as usual. The graph draws live while it runs. When it finishes, the time, yield, peak pressure, and average flow drop straight into the check-in's recipe, and the full shot is saved with the check-in.
 
-There's one wrinkle. A GaggiMate keeps its shot history behind an HTTP API that doesn't send CORS headers, so a web page can't read it. Its WebSocket has no such check and streams readings every 500 ms. So Mug Shot records the shot itself while the page is open. That means Chrome or Edge on a computer on the same Wi-Fi (Safari on iPhone blocks the local connection).
-
 # Analyze this shot
 <img class="image" src="https://d-halverson.github.io/assets/images/coffeetracker/gaggimate-shot-analysis.png" alt="A real check-in's shot graph with pressure, flow, temperature, and targets, followed by an AI shot analysis" width="500">
 
